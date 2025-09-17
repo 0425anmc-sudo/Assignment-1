@@ -1,0 +1,23 @@
+//*Asia M, Assignment 1, 9-15-25*//
+
+public class BankAccount {
+
+//*Declaring private fields accountNumber and balance*//
+
+private String accountNumber;
+private double balance;
+}
+
+//*account Num is set to "UNASSIGNED" and balance is at 0.0*//
+
+public Account() {
+        this.accountNumber = "UNASSIGNED";
+        this.balance = 0.0;
+    }
+ public Account(String accountNumber, double openingBalance) {
+        if (openingBalance < 0) {
+            throw new IllegalArgumentException("Opening balance cannot be negative.");
+        }
+        this.accountNumber = accountNumber;
+        this.balance = openingBalance;
+    }
